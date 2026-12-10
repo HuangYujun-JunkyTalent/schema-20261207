@@ -1,0 +1,15 @@
+{
+  "name": "schema-seminar-uncertain-co-design",
+  "private": true,
+  "config": {
+    "title": "Compositional Co-design under Uncertainty, and Its Links to Control Architecture Theory"
+  },
+  "scripts": {
+    "build": "node drawslidescode.cjs build",
+    "watch": "node drawslidescode.cjs watch",
+    "pdf": "node drawslidescode.cjs pdf",
+    "html": "node drawslidescode.cjs html",
+    "outline": "node drawslidescode.cjs outline",
+    "check": "node drawslidescode.cjs check"
+  }
+}

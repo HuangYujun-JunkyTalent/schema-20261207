@@ -1,0 +1,7 @@
+build/
+.DS_Store
+.claude/settings.local.json
+# The PowerPoint decks that the slides take content from, 470 MB, kept outside git
+ExamplePres/
+# The Keynote package that assets/keynote was extracted from, 272 MB, kept outside git
+assets/2026-05-15-GeneralExamPartII-Version2.key/
