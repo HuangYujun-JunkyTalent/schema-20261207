@@ -16,8 +16,8 @@ The RGB folder of their zip of the MIT logo holds PNG and SVG files.
 
 ## The title slide embeds a smaller copy of each file
 
-The cells `title-logo-cee`, `title-logo-lids`, `title-logo-idss` and `title-logo-mit` of the page `title-slide-1` of `slides.drawio.xml` hold the logos as data URIs, because the draw.io editor shows only a picture that sits inside the file.
-The mode `place-logos` of `drawslidescode.cjs` wrote the cells from the four files, with the command that the how-to on placing the logos of the skill `deck-skeleton` of DrawSlidesCode gives.
-The cells `thank-you-logo-cee`, `thank-you-logo-lids`, `thank-you-logo-idss` and `thank-you-logo-mit` of the page `thank-you-1` of `slides.drawio.xml` hold the same files on the slide of the acknowledgements, in place of the older logos of the Keynote deck.
+The cells `title-logo-cee`, `title-logo-lids`, `title-logo-idss` and `title-logo-mit` of the page `title-slide-1` of `schema.drawslides.xml` hold the logos as data URIs, because the draw.io editor shows only a picture that sits inside the file.
+The mode `place-logos` of the command line of DrawSlidesCode wrote the cells from the four files, with the command that the how-to on placing the logos of the skill `deck-skeleton` of DrawSlidesCode gives.
+The cells `thank-you-logo-cee`, `thank-you-logo-lids`, `thank-you-logo-idss` and `thank-you-logo-mit` of the page `thank-you-1` of `schema.drawslides.xml` hold the same files on the slide of the acknowledgements, in place of the older logos of the Keynote deck.
 The same mode placed them, with the options `--left`, `--right`, `--centre-y` and `--height`.
 To replace a logo, replace its file and run the same command again.

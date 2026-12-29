@@ -1,13 +1,50 @@
 {
-  "workbench.editorAssociations": {
-    "*.drawio.xml": "drawSlidesCode.textEditor"
-  },
-  "files.associations": {
-    "*.drawio.xml": "drawio"
-  },
-  "drawSlidesCode.slides": true,
+  "title": "Compositional Co-design under Uncertainty, and Its Links to Control Architecture Theory",
+  "slides": "schema.drawslides.xml",
+  "words": [
+    "Alharbi",
+    "antichain",
+    "antichains",
+    "Basciftci",
+    "Bertsimas",
+    "Cai",
+    "Censi",
+    "Dommel",
+    "Forré",
+    "Frazzoli",
+    "Furter",
+    "Hertog",
+    "Heunen",
+    "hypervolume",
+    "IDSS",
+    "Kammar",
+    "Kayacık",
+    "LICS",
+    "Matni",
+    "Mazo",
+    "Meshal",
+    "monoidal",
+    "Morari",
+    "Motzkin",
+    "multirate",
+    "Pappas",
+    "Pichler",
+    "polytopic",
+    "posets",
+    "Schrotenboer",
+    "Stamouli",
+    "Staton",
+    "Suter",
+    "Tsiamis",
+    "Ursavas",
+    "Verhoek",
+    "YFA",
+    "Yubo",
+    "Yujun",
+    "Zardini"
+  ],
   "drawSlidesCode.templates": [
-    "${deckFolder}/templates/*.drawio.xml"
+    "${deckFolder}/templates/*.drawslides.xml"
   ],
   "drawSlidesCode.deckStyles": {
     "text": {
